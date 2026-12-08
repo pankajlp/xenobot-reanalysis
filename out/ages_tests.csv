@@ -1,0 +1,9 @@
+"comparison","strata","pct_set","pct_ref","odds_ratio","p"
+"unique vs epidermal control (paper's comparison)","Opisthokonta+Eumetazoa",37.2,32.6,1.22,0.065
+"unique vs epidermal control (paper's comparison)","All life+Eukaryota",40.9,51.9,0.64,2e-05
+"unique vs all tested genes","Opisthokonta+Eumetazoa",37.2,33,1.2,0.069
+"unique vs all tested genes","All life+Eukaryota",40.9,53.3,0.61,1.9e-07
+"all up vs all tested genes","Opisthokonta+Eumetazoa",32.9,33.2,0.99,0.92
+"all up vs all tested genes","All life+Eukaryota",48.2,53.2,0.82,0.031
+"epidermal control vs all tested genes","Opisthokonta+Eumetazoa",32.6,33.5,0.96,0.44
+"epidermal control vs all tested genes","All life+Eukaryota",51.9,52.6,0.97,0.55

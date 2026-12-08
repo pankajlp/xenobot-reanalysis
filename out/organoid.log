@@ -1,0 +1,67 @@
+Base-symbol genes tested: 20162  up in Xenobots (FDR<.05, lFC>2): 1244 
+Organoid base symbols: 41913  shared with Xenobot tested genes: 15565 
+
+How much of each gene list is already expressed by ordinary animal-cap organoids?
+                                               set n_in_list
+              All up-genes in Xenobots (our rerun)      1244
+                               Supp Data 2 (1,742)      1486
+                               Supp Data 3 (1,078)       832
+             Supp Data 4 (537, final 'unique' set)       407
+ All genes expressed in Xenobots (CPM>1), baseline     15995
+ n_matched_to_organoid pct_expressed_st32_organoid pct_expressed_st16_organoid
+                   903                        87.2                        76.6
+                  1083                        82.9                        73.2
+                   682                        90.8                        84.8
+                   312                        86.2                        76.9
+                 12659                        86.1                        83.5
+ pct_rising_after_st16 pct_rising_st25_to_32 median_CPM_xenobot
+                  36.7                  10.7               19.1
+                  35.1                  10.4               16.8
+                  32.6                   8.4               25.1
+                  38.8                  12.8               20.0
+                  20.5                   4.8               14.8
+ median_CPM_st32_organoid median_CPM_embryo
+                     22.2               3.1
+                     18.2               3.2
+                     29.1               5.8
+                     20.7               5.9
+                     17.2              14.2
+
+Final set (n=312): log2CPM correlation Xenobot~organoid32 r = 0.75; Xenobot~embryo r = 0.81
+Median log2 ratio Xenobot/organoid32 = -0.04; Xenobot/embryo = 1.75
+Share > 4-fold above st-32 organoid: 9.0%; > 4-fold above embryo: 35.3%
+Calibration, all genes expressed in Xenobots (n=12659): median log2 Xenobot/organoid32 = -0.18; >4-fold above organoid: 6.9%
+
+Highlighted genes:
+   gene in_final_set logFC_xenobot_vs_embryo CPM_xenobot CPM_embryo CPM_org16
+  foxj1        FALSE                    2.76        48.0        7.1     212.8
+  dnah9        FALSE                    3.17       392.3       44.0     175.5
+  hydin        FALSE                    2.88       201.2       27.4      86.9
+  itln1        FALSE                    2.60      4634.0      765.9    1330.2
+   msln        FALSE                    3.08       273.8       32.2       2.0
+ spint2        FALSE                    2.20       399.5       86.8     811.4
+ znf750        FALSE                    2.15       188.9       42.7     641.1
+   atf3         TRUE                    3.04        27.9        3.3       7.0
+  ddit3         TRUE                    1.41         4.2        1.6       0.9
+   egr1         TRUE                    2.63        66.8       10.4      21.3
+    fos        FALSE                    2.84         6.9        1.0     117.1
+    jun        FALSE                    1.45        50.6       18.4      24.2
+  clic4        FALSE                   -4.68         1.5       36.2       0.1
+   tnmd        FALSE                   -1.64         1.0        2.2       0.0
+    ntm        FALSE                   -2.96         2.2       14.8       0.0
+ CPM_org25 CPM_org32
+      92.8      78.4
+     280.3     175.4
+     148.8      94.8
+    4841.0    9028.1
+      70.2     295.9
+     720.5     728.0
+     296.6     181.6
+       4.8      11.4
+       1.6       5.4
+      10.3      18.5
+      15.7       7.2
+      27.8      28.2
+       0.2       0.5
+       0.0       0.3
+       0.0       0.1

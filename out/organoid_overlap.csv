@@ -1,0 +1,6 @@
+"set","n_in_list","n_matched_to_organoid","pct_expressed_st32_organoid","pct_expressed_st16_organoid","pct_rising_after_st16","pct_rising_st25_to_32","median_CPM_xenobot","median_CPM_st32_organoid","median_CPM_embryo"
+"All up-genes in Xenobots (our rerun)",1244,903,87.2,76.6,36.7,10.7,19.1,22.2,3.1
+"Supp Data 2 (1,742)",1486,1083,82.9,73.2,35.1,10.4,16.8,18.2,3.2
+"Supp Data 3 (1,078)",832,682,90.8,84.8,32.6,8.4,25.1,29.1,5.8
+"Supp Data 4 (537, final 'unique' set)",407,312,86.2,76.9,38.8,12.8,20,20.7,5.9
+"All genes expressed in Xenobots (CPM>1), baseline",15995,12659,86.1,83.5,20.5,4.8,14.8,17.2,14.2

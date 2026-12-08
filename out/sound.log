@@ -1,0 +1,10 @@
+Genes in the final 537 set with a sound/mechanosensation GO annotation: 7
+BSND, KCNQ1, MYO15A, SLC26A4, TMC2, TMC7, TNF
+
+  gene CPM_xenobot CPM_embryo CPM_org_st25 CPM_org_st32 org32_ge_half_xenobot
+  BSND         9.4        3.6         10.8         10.2                  TRUE
+ KCNQ1        46.4       20.8         73.1         64.7                  TRUE
+  TMC7        44.4       12.3         71.0         66.4                  TRUE
+   TNF        10.3        1.2          9.6         13.4                  TRUE
+
+Matched to both datasets: 4 of 7. In st-32 organoids at >= half the Xenobot level: 4; median CPM Xenobot 27.4, organoid 39.0, embryo 8.0

@@ -1,0 +1,30 @@
+Genes with no zero count: 24305 (paper 25,276)
+                                                  frac_CVX_gt_CVE mean_CVX
+paper method: raw counts, x sqrt(50) / x sqrt(10)          0.9647   2.5857
+raw counts, pool-level CV (no sqrt(n))                     0.8564   0.3657
+TMM CPM, x sqrt(50) / x sqrt(10)                           0.8936   1.5247
+TMM CPM, pool-level CV (no sqrt(n))                        0.6545   0.2156
+                                                  mean_CVE median_ratio
+paper method: raw counts, x sqrt(50) / x sqrt(10)   0.5272       5.5008
+raw counts, pool-level CV (no sqrt(n))              0.1667       2.4600
+TMM CPM, x sqrt(50) / x sqrt(10)                    0.4497       3.1727
+TMM CPM, pool-level CV (no sqrt(n))                 0.1422       1.4189
+
+sqrt(50/10) = 2.236: the multiplier alone makes CV_X 2.24x CV_E when pools vary equally.
+
+Library sizes (M):
+S01_Ctrl  S06_Emb S07_Ctrl  S12_Emb S13_Ctrl  S18_Emb 
+   15.58    17.49    20.30    18.82    13.58    22.19 
+TMM norm factors:
+[1] 0.934 1.223 1.049 0.982 0.877 0.969
+
+Pool-level CV ratio X/E (TMM CPM): median 1.42, IQR 0.78-2.60
+
+Sample correlation (logCPM, all filtered genes):
+         S01_Ctrl S06_Emb S07_Ctrl S12_Emb S13_Ctrl S18_Emb
+S01_Ctrl    1.000   0.655    0.982   0.662    0.977   0.694
+S06_Emb     0.655   1.000    0.671   0.981    0.626   0.977
+S07_Ctrl    0.982   0.671    1.000   0.682    0.969   0.713
+S12_Emb     0.662   0.981    0.682   1.000    0.634   0.979
+S13_Ctrl    0.977   0.626    0.969   0.634    1.000   0.667
+S18_Emb     0.694   0.977    0.713   0.979    0.667   1.000

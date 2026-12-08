@@ -1,0 +1,5 @@
+"","frac_CVX_gt_CVE","mean_CVX","mean_CVE","median_ratio"
+"paper method: raw counts, x sqrt(50) / x sqrt(10)",0.9647,2.5857,0.5272,5.5008
+"raw counts, pool-level CV (no sqrt(n))",0.8564,0.3657,0.1667,2.46
+"TMM CPM, x sqrt(50) / x sqrt(10)",0.8936,1.5247,0.4497,3.1727
+"TMM CPM, pool-level CV (no sqrt(n))",0.6545,0.2156,0.1422,1.4189

@@ -1,0 +1,6 @@
+"comparison","set_n","thanato_in_set","pct_set","pct_background","odds_ratio","p"
+"paper: unique (537) vs epidermal control (2,635)",537,19,3.54,1.63,2.21,0.006
+"unique (537) vs all tested genes",354,14,3.95,2.02,2.06,0.018
+"all up-genes vs all tested genes",508,17,3.35,2.02,1.73,0.036
+"all DOWN-genes vs all tested genes",2183,40,1.83,2.02,0.89,0.56
+"epidermal control list vs all tested genes",1871,38,2.03,2.02,1.01,0.93

@@ -1,0 +1,49 @@
+Lists: unique 537, control 2635, thanato 336, thanato-in-unique (paper) 19
+Tested genes mapping to human symbols: 11982; all up: 508; all down: 2183
+
+Thanatotranscriptome genes:
+                                       comparison set_n thanato_in_set pct_set
+ paper: unique (537) vs epidermal control (2,635)   537             19    3.54
+                 unique (537) vs all tested genes   354             14    3.95
+                 all up-genes vs all tested genes   508             17    3.35
+               all DOWN-genes vs all tested genes  2183             40    1.83
+       epidermal control list vs all tested genes  1871             38    2.03
+ pct_background odds_ratio     p
+           1.63       2.21 0.006
+           2.02       2.06 0.018
+           2.02       1.73 0.036
+           2.02       0.89 0.560
+           2.02       1.01 0.930
+Thanato genes in the unique set: ABCA12, ATF3, DDIT3, EGR1, FOSB, GADD45A, IFNAR2, IL17C, IL1B, KLF15, LEP, RGL1, SKAP2, SLC14A2, SLC26A4, SOCS3, TNFRSF9, TRPM5, TTLL10 
+
+Gene-age distribution (% of genes with an age; Liebeskind 2016 human consensus):
+                          All life Eukaryota Opisthokonta Eumetazoa Vertebrata
+unique (537)                  14.1      26.7          7.8      29.3       17.2
+epidermal control (2,635)     15.0      36.8          5.9      26.8       13.4
+all up-genes                  14.5      33.7          5.4      27.5       15.3
+all tested genes              16.5      36.5          5.7      27.5       12.1
+all down-genes                10.7      19.4          5.3      40.1       21.9
+                          Mammalia
+unique (537)                   4.8
+epidermal control (2,635)      2.1
+all up-genes                   3.6
+all tested genes               1.7
+all down-genes                 2.6
+                                       comparison                 strata
+ unique vs epidermal control (paper's comparison) Opisthokonta+Eumetazoa
+ unique vs epidermal control (paper's comparison)     All life+Eukaryota
+                       unique vs all tested genes Opisthokonta+Eumetazoa
+                       unique vs all tested genes     All life+Eukaryota
+                       all up vs all tested genes Opisthokonta+Eumetazoa
+                       all up vs all tested genes     All life+Eukaryota
+            epidermal control vs all tested genes Opisthokonta+Eumetazoa
+            epidermal control vs all tested genes     All life+Eukaryota
+ pct_set pct_ref odds_ratio       p
+    37.2    32.6       1.22 6.5e-02
+    40.9    51.9       0.64 2.0e-05
+    37.2    33.0       1.20 6.9e-02
+    40.9    53.3       0.61 1.9e-07
+    32.9    33.2       0.99 9.2e-01
+    48.2    53.2       0.82 3.1e-02
+    32.6    33.5       0.96 4.4e-01
+    51.9    52.6       0.97 5.5e-01

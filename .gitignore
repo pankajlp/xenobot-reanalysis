@@ -1,0 +1,5 @@
+Rlib/
+.DS_Store
+EMAIL_*
+data/paper_*.xml
+out/dgelist.rds
